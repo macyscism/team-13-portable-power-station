@@ -1407,3 +1407,11 @@ padding-bottom: 280px;
     padding: 22px;
   }
 }
+.schematic-image {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  margin: 25px auto;
+  border-radius: 10px;
+}
