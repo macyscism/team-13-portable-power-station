@@ -1414,4 +1414,16 @@ padding-bottom: 280px;
   height: auto;
   margin: 25px auto;
   border-radius: 10px;
+}.system-block-diagram {
+  margin: 35px auto;
+  text-align: center;
+}
+
+.block-diagram-image {
+  display: block;
+  width: 100%;
+  max-width: 950px;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 10px;
 }
