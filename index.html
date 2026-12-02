@@ -390,7 +390,7 @@
   <h3>Organizing the Project Plan</h3>
   <ul>
     <li>Reviewed website updates, including the project timeline and team biographies.</li>
-    <li>Continued organizing the project schedule and tracking upcoming work.</li>
+    <li>Continued organizing the project schedule and tracking upcoming tasks.</li>
   </ul>
 </article>
 
@@ -401,9 +401,9 @@
   </div>
   <h3>Researching Batteries &amp; Sensors</h3>
   <ul>
-    <li>Researched battery options, including a 12.8 V LiFePO₄ configuration.</li>
-    <li>Studied voltage measurement hardware and the ADS7816 analog-to-digital converter.</li>
-    <li>Divided research into solar panels, inverter design, battery charging, and embedded controls.</li>
+    <li>Compared battery options, including a 12.8 V LiFePO₄ configuration.</li>
+    <li>Researched voltage measurement hardware and the ADS7816 analog-to-digital converter.</li>
+    <li>Divided research among solar panels, inverter design, battery charging, and embedded controls.</li>
   </ul>
 </article>
 
@@ -414,9 +414,9 @@
   </div>
   <h3>Developing the MPPT Controller</h3>
   <ul>
-    <li>Developed the basic idea for a maximum power point tracking algorithm using voltage, current, and power measurements.</li>
-    <li>Started Arduino Nano ESP32 firmware focused on reading and monitoring system measurements.</li>
-    <li>Established preliminary sensor and microcontroller pin assignments.</li>
+    <li>Developed an initial approach for an MPPT algorithm using voltage, current, and power measurements.</li>
+    <li>Started Arduino Nano ESP32 firmware to read and monitor system measurements.</li>
+    <li>Established preliminary pin assignments for sensors and the microcontroller.</li>
   </ul>
 </article>
 
@@ -429,7 +429,7 @@
   <ul>
     <li>Acquired an Arduino Nano ESP32, a collapsible solar panel, and a 12.8 V battery for the prototype.</li>
     <li>Continued researching MPPT operation, current sensors, and voltage measurement.</li>
-    <li>Explored MOSFET options compatible with the controller's 3.3 V signals.</li>
+    <li>Compared MOSFET options that can work with the controller's 3.3 V signals.</li>
   </ul>
 </article>
 
@@ -440,7 +440,7 @@
   </div>
   <h3>Designing the Converter Circuits</h3>
   <ul>
-    <li>Studied buck and boost converters to understand how to adjust voltage for battery charging.</li>
+    <li>Studied buck and boost converters and how they adjust voltage for battery charging.</li>
     <li>Developed preliminary microcontroller pin assignments for voltage, current, and temperature measurements.</li>
     <li>Updated the Arduino code to collect and process sensor readings.</li>
     <li>Discussed prototype testing and component compatibility.</li>
@@ -455,54 +455,50 @@
   <h3>Evaluating Converter Designs</h3>
   <ul>
     <li>Researched bidirectional buck-boost converters and how switching circuits control power flow.</li>
-    <li>Continued developing the embedded code for sensor readings and system monitoring.</li>
-    <li>Reviewed MOSFET control, gate drivers, and the need for safe switching between power devices.</li>
+    <li>Continued developing embedded code for sensor readings and system monitoring.</li>
+    <li>Reviewed MOSFET control, gate drivers, and safe switching between power devices.</li>
   </ul>
 </article>
+
+ <div class="progress-lower-grid">
+
+  <article class="progress-detail-card">
+    <h3>Current Technical Challenges</h3>
+
+    <p>
+      One challenge is developing a solar-charging circuit that can
+      adjust to changing sunlight and safely charge the battery.
+      Our team is evaluating different converter designs and
+      determining which electronic components are needed.
+    </p>
+
+    <p>
+      Another challenge is making sure the battery, sensors,
+      microcontroller, and power electronics work together correctly.
+      We are also working through how to measure voltage, current,
+      and temperature while keeping the system safe and reliable.
+    </p>
+  </article>
+
+  <article class="progress-detail-card next-steps-card">
+    <h3>Current Development Focus</h3>
+
+    <ul>
+      <li>Test the battery and solar-charging setup.</li>
+      <li>Finalize voltage and current sensor measurements.</li>
+      <li>Select compatible MOSFETs and gate-driver components.</li>
+      <li>Continue developing and testing the controller software.</li>
+      <li>Evaluate converter designs for reliable battery charging.</li>
+    </ul>
+  </article>
+
 </div>
 
-  <div class="progress-lower-grid">
-
-    <article class="progress-detail-card">
-      <h3>Current Technical Challenges</h3>
-
-      
-<p>
-  One challenge is figuring out how to build a solar charger that
-  adjusts to sunlight and safely sends electricity to the battery.
-  Our team needs to choose the right electronic parts and determine
-  how to measure the electricity moving through the system.
+<p class="progress-note">
+  Retrospective summary of project progress through Week 11.
+  Current development priorities reflect ongoing work and have
+  not been presented as completed tasks.
 </p>
-
-<p>
-  Another challenge is making sure the solar charger, battery,
-  small control computer, sensors, and display all work together
-  correctly. We also need to make sure the parts are available and
-  the design stays within our time and budget.
-</p>
-
-    </article>
-
-    <article class="progress-detail-card next-steps-card">
-      <h3>Next Steps Documented in Week 5</h3>
-
-      <ul>
-        
-<li>Review the simulation tools and solar-energy materials recommended by Dr. Muljadi.</li>
-<li>Begin creating a computer model of our solar charger so we can explore how it should work before building it.</li>
-<li>Research how the charger adjusts to sunlight and how its electronic parts work together.</li>
-<li>Continue choosing components and create a preliminary parts list with estimated costs.</li>
-
-      </ul>
-    </article>
-
-  </div>
-
-  <p class="progress-note">
-    Retrospective summary of submitted weekly status reports.
-    The next steps above reflect the Week 5 plan and are not presented
-    as completed work.
-  </p>
 </section>
 
 
