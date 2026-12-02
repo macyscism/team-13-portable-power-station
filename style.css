@@ -1426,4 +1426,16 @@ padding-bottom: 280px;
   height: auto;
   margin: 20px auto;
   border-radius: 10px;
+}.system-block-diagram {
+  text-align: left;
+}
+
+.system-block-diagram h3,
+.system-block-diagram p {
+  text-align: left !important;
+}
+
+.block-diagram-image {
+  display: block;
+  margin: 20px auto;
 }
